@@ -10,17 +10,19 @@ Create a dataset to store your proxmox disk
 
 <img width="799" height="497" alt="truenas-dataset-edit" src="https://github.com/user-attachments/assets/5cf2b88f-ea17-45f6-b1c7-234d38b98423" />
 
-<img width="1024" height="509" alt="truenas-datasets_1024" src="https://github.com/user-attachments/assets/ef7bbc41-e6f3-416a-97bc-7afb62b9b502" />
+<img width="1024" height="486" alt="truenas-datasets_1024" src="https://github.com/user-attachments/assets/b0e259f9-a696-4f7d-920d-c7c9ad9989f2" />
+
 
 ### 2. Enable iSCSI
-<img width="1024" height="509" alt="truenas-services_1024" src="https://github.com/user-attachments/assets/72359da7-2b29-43a5-8f4b-92564daf90dd" />
+<img width="1024" height="486" alt="truenas-services_1024" src="https://github.com/user-attachments/assets/eef750f6-2ff2-4619-82e4-6e5bae4ab6d0" />
+
 
 ### 3. Configure iSCSI
-<img width="1024" height="509" alt="truenas-shares_1024" src="https://github.com/user-attachments/assets/d35e7979-7f67-4e59-b226-412d6b80f032" />
+<img width="1024" height="486" alt="truenas-shares_1024" src="https://github.com/user-attachments/assets/d4d8ec19-ee80-43dd-a158-9eb513fcbace" />
 
 Before attempting to configure a target, portals and initiators must be configured first. 
 
-<img width="1024" height="509" alt="truenas-iscsi_1024" src="https://github.com/user-attachments/assets/e15555b6-7776-4b26-b097-0a034241583e" />
+<img width="1024" height="486" alt="truenas-iscsi_1024" src="https://github.com/user-attachments/assets/17c85058-828f-4586-a0fe-c4bf631a2a52" />
 
 #### Portals
 Configure a portal group to listen on 0.0.0.0:3260
@@ -50,7 +52,6 @@ Create an API Key and store it in a safe place.
 <img width="1024" height="509" alt="truenas-apikey_1024" src="https://github.com/user-attachments/assets/ffd7f55d-0f2e-474a-b315-91f65d3e893a" />
 
 <img width="481" height="389" alt="truenas-apikey-edit" src="https://github.com/user-attachments/assets/f14492af-7d14-4e57-a9d8-3388cb37cc4d" />
-
 <img width="552" height="355" alt="truenas-apikey-output" src="https://github.com/user-attachments/assets/524f862a-8c11-4dfe-a9f9-20e2687580bc" />
 
 ## Proxmox
@@ -91,6 +92,8 @@ truenas: truenas
     truenas_apiv4_host 10.0.0.1
     truenas_use_ssl 1
 ```
+
+<img width="1024" height="486" alt="proxmox-summary_1024" src="https://github.com/user-attachments/assets/2100b6f3-9f1c-4c42-aa2f-761b2cd65d3d" />
 
 ### Known Issues
 Occasionally proxmox experiences a connection issue when first setting up the storage. Restarting services may be required
