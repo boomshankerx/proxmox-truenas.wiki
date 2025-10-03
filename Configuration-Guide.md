@@ -6,7 +6,7 @@ This guide provides basic setup instructions for beginners. It does not implemen
 
 ## TrueNAS
 ### 1. Create Dataset
-Create a dataset to store your proxmox disk
+Create a dataset to store your proxmox disks
 
 <img width="799" height="497" alt="truenas-dataset-edit" src="https://github.com/user-attachments/assets/5cf2b88f-ea17-45f6-b1c7-234d38b98423" />
 
