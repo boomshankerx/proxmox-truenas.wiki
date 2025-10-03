@@ -59,7 +59,7 @@ Create an API Key and store it in a safe place.
 
 New storage can be added by editing storage.cfg or via pvesm
 
-### Pvesm
+### pvesm
 ``` 
 pvesm add truenas truenas \
 --blocksize 16k \
