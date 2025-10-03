@@ -18,9 +18,14 @@ Create a dataset to store your proxmox disk
 
 
 ### 3. Configure iSCSI
+Before attempting to configure a target, portals and initiators must be configured first. 
+
 <img width="1024" height="486" alt="truenas-shares_1024" src="https://github.com/user-attachments/assets/d4d8ec19-ee80-43dd-a158-9eb513fcbace" />
 
-Before attempting to configure a target, portals and initiators must be configured first. 
+#### Global Config
+Set / Get Base Name (IQN target)
+
+<img width="476" height="539" alt="truenas-global" src="https://github.com/user-attachments/assets/02ec2f96-f38f-49a5-b90e-b210a4de5ce0" />
 
 <img width="1024" height="486" alt="truenas-iscsi_1024" src="https://github.com/user-attachments/assets/17c85058-828f-4586-a0fe-c4bf631a2a52" />
 
