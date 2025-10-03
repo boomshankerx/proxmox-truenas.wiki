@@ -27,8 +27,6 @@ Set / Get Base Name (IQN target)
 
 <img width="476" height="539" alt="truenas-global" src="https://github.com/user-attachments/assets/02ec2f96-f38f-49a5-b90e-b210a4de5ce0" />
 
-<img width="1024" height="486" alt="truenas-iscsi_1024" src="https://github.com/user-attachments/assets/17c85058-828f-4586-a0fe-c4bf631a2a52" />
-
 #### Portals
 Configure a portal group to listen on 0.0.0.0:3260
 
